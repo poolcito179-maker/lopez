@@ -1,0 +1,2 @@
+# poolcito
+Curriculo viate
